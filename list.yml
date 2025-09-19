@@ -1,0 +1,6 @@
+dataset: 
+    connect: 
+        threshold: [0.30, 0.29, 0.28, 0.27, 0.25]
+    # chess: 
+    #     threshold: [0.19, 0.18, 0.17, 0.16, 0.15]
+algorithm: [fhm, hui_miner]
